@@ -1,0 +1,19 @@
+{
+  "name": "gestion-etudiants-cicd",
+  "version": "1.0.0",
+  "description": "Application web de gestion des étudiants avec validation JavaScript, persistance `localStorage`, tests unitaires **Jest** et pipeline **CI/CD GitHub Actions** vers **GitHub Pages**.",
+  "main": "app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
